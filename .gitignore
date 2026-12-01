@@ -1,0 +1,27 @@
+# Local environment and secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Python and editor state
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+
+# Reproducible downloads and simulation builds
+/data/
+/build/
+/sim_build/
+*.vvp
+*.vcd
+*.fst
+!/waveforms/*.vcd
+!/waveforms/*.fst
+
+# FPGA and physical design tool scratch files
+.Xil/
+*.jou
+*.str
